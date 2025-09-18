@@ -1,0 +1,56 @@
+{
+  "name": "resiliencenodej",
+  "version": "1.0.0",
+  "description": "A resilient HTTP client for Node.js inspired by Java's resilience4j library. Provides essential resilience patterns (Circuit Breaker, Bulkhead, Rate Limiter, Retry, Time Limiter) to prevent cascading failures in distributed systems, plus enterprise-scale bulk job processing capabilities.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "start": "node src/index.js",
+    "example": "node examples/app-2-example.js",
+    "example:basic": "node examples/basic-example.js",
+    "example:bulk": "node examples/bulk-job-example.js",
+    "demo:bulk": "node examples/bulk-demo.js",
+    "mock:server": "node examples/mock-app2-server.js",
+    "demo:bulk:mock": "node scripts/start-with-mock.js demo",
+    "example:bulk:mock": "node scripts/start-with-mock.js example",
+    "mock:start": "node scripts/start-with-mock.js server"
+  },
+  "keywords": [
+    "resilience",
+    "circuit-breaker",
+    "bulkhead",
+    "rate-limiter",
+    "retry",
+    "time-limiter",
+    "http-client",
+    "fault-tolerance",
+    "microservices",
+    "reliability",
+    "nodejs",
+    "javascript",
+    "bulk-processing",
+    "tps-control"
+  ],
+  "author": "ResilienceNodej Contributors",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/resiliencenodej.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/resiliencenodej/issues"
+  },
+  "homepage": "https://github.com/your-username/resiliencenodej#readme",
+  "dependencies": {
+    "@types/jest": "^30.0.0",
+    "axios": "^1.12.2",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "jest": "^30.1.3",
+    "node-fetch": "^3.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
